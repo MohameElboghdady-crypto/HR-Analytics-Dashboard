@@ -20,7 +20,7 @@ Records of 2,076 employees spanning 1989 to 2022 (branch, company, job title, na
 - **Broke down the salary package into basic salary and allowances (housing, food, medical, transportation, travel) and compared pay across branches.**
 - **Added slicers (branch, company, gender, nationality, employment status), a metric-switch parameter, and page navigation.**
 - **Add a calculated column that compares each employee’s salary to their department’s median (𝑆𝑎𝑙𝑎𝑟𝑦 𝑃𝑒𝑛𝑒𝑡𝑟𝑎𝑡𝑖𝑜𝑛 𝑅𝑎𝑡𝑖𝑜)**
-- 
+ 
 ##  🚀 Key finding:
 -**Attrition is concentrated in a few branches, led by Fleet Warehouse.**
    The overall attrition rate is 8.57% (178 employees left out of about 2K), but Fleet Warehouse reaches 16.67%, almost double the company average, followed by Civil Projects at 9.93%. Nitaqat has the lowest rate at 1.42%. Retention efforts should start with these two branches.
